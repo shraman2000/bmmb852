@@ -1,0 +1,7 @@
+fasta/
+fastq/
+gtf/
+idx/
+counts/
+results/
+*.tar.gz

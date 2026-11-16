@@ -15,3 +15,4 @@ Coursework repository for Applied Bioinformatics (2026).
 - [Week 09: Design-file-driven multi-sample variant workflow](week09/README.md) 
 - [Week 10: Call peaks from ChIP-seq data](week10/README.md)
 - [Week 11: Visualize RNA-Seq gene expression in IGV](week11/README.md)
+- [Week 12: Transcript and gene count matrices from salmon](week12/README.md)
