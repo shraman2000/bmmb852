@@ -16,3 +16,4 @@ Coursework repository for Applied Bioinformatics (2026).
 - [Week 10: Call peaks from ChIP-seq data](week10/README.md)
 - [Week 11: Visualize RNA-Seq gene expression in IGV](week11/README.md)
 - [Week 12: Transcript and gene count matrices from salmon](week12/README.md)
+- [Week 13: Evaluate differential expression on simulated RNA-Seq](week13/README.md)

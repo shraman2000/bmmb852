@@ -1,0 +1,7 @@
+simulated_counts.csv
+simulated_design.csv
+edger.csv
+deseq2.csv
+src/simulate_counts.r
+src/edger.r
+src/deseq2.r
